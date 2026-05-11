@@ -12,7 +12,7 @@ public class App
     public static void main( String[] args )
     {
         StudentService studentService = new StudentService();
-        Student s1 = new Student(1,"Ritik","Sharma","ritik@123","JAVA",true);
+        Student s1 = new Student(1,"RitikH","Sharma","ritik@123","JAVA",true);
 
         Student s2 = new Student(2,"Ritik2","Sharma2","ritik@1234","PYTHON",true);
 
